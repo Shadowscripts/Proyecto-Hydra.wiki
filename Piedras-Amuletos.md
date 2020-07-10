@@ -30,4 +30,4 @@ Habran 4 o 5 piedras, ya que el boss en la lucha final tendra 3 de las 4 peidras
 ## Piedra colgante de San Benito (Protagonista)
 - Fuerza natural buena que combate la maldad
 
-![piedra benito ejemplo](colgante de San Benito)
+![benito ejemplo](https://http2.mlstatic.com/set-2-medalla-san-benito-para-pared-grande-y-escritorio-med-D_NQ_NP_933133-MLM26111742075_102017-F.webp)
