@@ -2,10 +2,13 @@ Habran 4 o 5 piedras, ya que el boss en la lucha final tendra 3 de las 4 peidras
 
 ## Piedra Obsiadiana (Piedra del sabio): 
 -Tiene un poder para hacer que las cosas aparezcan
+
 -Hace que lo escondido se muestre
+
 -Sino se controla bien puede modificar al portador alterando su estado, maldecir o otras cosas peores( este peude ser la parte que nos permita nerfear al boss en la batalla final) 
 
 -Nos muestra el otro lado de las cosas, nos muestra lo que necesitamos saber.
+
 -Sana y cura, pero es una piedra muy poderosa y no todo el mundo esta en grado de ver o sentir lo que saca a relucir.
 
 ## Piedra del hermano (si es chico hay que pensar en alguna piedra de fuego) o hermana (Talisman de lamaja)
