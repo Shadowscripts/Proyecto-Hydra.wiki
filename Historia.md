@@ -4,7 +4,7 @@ La historia tiene 3 partes.
 
 Introduccion: 
 
-Primera parte: Aventura para encontrar al asbio para que nos diga donde esta nuestro hermano.
+Primera parte: Aventura para encontrar al sabio para que nos diga donde esta nuestro hermano.
 
 Segunda parte: Aventura para encontrar a nuestro hermano.
 
