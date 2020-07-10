@@ -1,1 +1,1 @@
-Welcome to the Proyecto-Hydra wiki!
+[Historia](https://github.com/Shadowscripts/Proyecto-Hydra/wiki/Historia)
